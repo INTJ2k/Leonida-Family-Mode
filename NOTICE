@@ -1,0 +1,36 @@
+Leonida Family Mode
+Copyright (C) 2026-2027 AYMAN (github.com/INTJ2k)
+https://github.com/INTJ2k/Leonida-Family-Mode
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
+version. It comes without any warranty. The full text is in LICENSE.
+
+ADDITIONAL TERMS, under section 7 of the GNU General Public License, version 3
+
+1. Attribution (7b). Every copy and every work based on this one keeps, unchanged and easy to find:
+   a. the copyright notices at the top of the source files and this file;
+   b. the credit "Leonida Family Mode by AYMAN (github.com/INTJ2k)" in its README or on its download page, and in the
+      notices it shows or logs while it runs.
+2. Origin (7c). Nobody may present this work, or a work based on it, as entirely their own. A changed version says
+   clearly that it was changed, and by whom.
+3. Names (7d, 7e). A changed version goes by another name. The names "Leonida Family Mode", "AYMAN" and "Dockside" may
+   be used to give credit, not to suggest that AYMAN made or approved the changed version.
+4. Permission (7). You may combine this work with Grand Theft Auto VI, with the programs that run it on a PC and with
+   ViceHook, and pass on the result, although those are not under this licence.
+
+Translating the code to another language, renaming things in it, or rewriting it from this source, by whatever means,
+gives a work based on this one: the same terms hold.
+
+The source and the program carry marks that show where they come from.
+
+The lists in research/ and the tables made from them in src/*.inc are part of this work, except what is named below.
+
+WORK OF OTHERS in here keeps its own licence and its own credit. See licenses/ and sdk/LICENSE-vicehook:
+
+- Modesty 6 by Omar Raslan (MIT): how clothes are read and put on, the kinds of clothes (src/categories.inc).
+- Kerosene by ACDevkit and contributors (MIT): the game's clothing routines, the model names (src/people.inc).
+- ViceHook by Ethan Aldrich (MIT): sdk/, and how to list everybody in the game.
+- GTA VI NativeDB (CC BY 4.0): the names in sdk/inc/natives.h, adapted by ViceHook.
+
+Not connected to Rockstar Games or Take-Two. No game file and no picture of the game is in here.

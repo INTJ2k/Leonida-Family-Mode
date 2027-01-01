@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.lib binary
+sdk/inc/* linguist-vendored
+*.inc linguist-generated
